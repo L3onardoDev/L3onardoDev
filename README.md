@@ -94,17 +94,6 @@ Me interesso por lógica de programação, bancos de dados e aplicações bem es
 
 <br />
 
-## 📊 Atividade no GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=L3onardoDev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2563EB&icon_color=2563EB&text_color=C9D1D9&count_private=true" alt="Estatísticas do GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=L3onardoDev&layout=compact&hide_border=true&bg_color=0D1117&title_color=2563EB&text_color=C9D1D9" alt="Linguagens mais usadas" />
-
-</div>
-
-<br />
-
 ## 🤝 Vamos conversar?
 
 Estou aberto a feedbacks, trocas de experiência e oportunidades na área de desenvolvimento. Fique à vontade para chamar pelo [LinkedIn](https://www.linkedin.com/in/leonardo-barbosa-barbosa-b48194369) ou por [e-mail](mailto:leonardo.b.pereira@edu.senai.br).
