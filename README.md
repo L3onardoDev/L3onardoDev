@@ -16,7 +16,6 @@
 
 <img src="https://img.shields.io/badge/Status-Estudando%20e%20construindo-2563EB?style=flat-square" alt="Status" />
 <img src="https://img.shields.io/badge/Formação-SENAI-111827?style=flat-square" alt="Formação SENAI" />
-<img src="https://img.shields.io/badge/Foco-Web%20Front--end-2563EB?style=flat-square" alt="Foco em Web Front-end" />
 <img src="https://komarev.com/ghpvc/?username=L3onardoDev&label=Visitas&color=111827&style=flat-square" alt="Visitas ao perfil" />
 
 </div>
